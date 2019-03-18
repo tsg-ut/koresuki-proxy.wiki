@@ -7,7 +7,7 @@ TSGメンバーはだれでもkoresuki-botを利用して自動で「これす�
 3. masterにpushすると自動でHerokuにデプロイされます
 4. デプロイされたらこんな感じでkoresuki-botから「これすき」することができます
 
-    `curl -X POST --data '{"key":"********","url":"https://google.com"}' https://koresuki-proxy.herokuapp.com/`
+    `curl -X POST -H 'Content-Type: application/json' --data '{"key":"********","url":"https://google.com"}' https://koresuki-proxy.herokuapp.com/`
 
 5. あとはIFTTTなどを利用すると各種SNSのブックマークを自動でkoresuki-botに流すことができるようになります
 
